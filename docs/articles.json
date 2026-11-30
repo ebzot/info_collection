@@ -6461,6 +6461,45 @@
     ]
   },
   {
+    "title": "「イラン軍がStarlinkを利用してアメリカ軍への攻撃を行っていた」との報道をSpaceXが「明らかにデタラメ」と否定",
+    "url": "https://gigazine.net/news/20261130-iran-used-starlink-to-attack-us-report/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 30 Nov 2026 11:10:00 +0900",
+    "fetched_at": "2026-11-30T02:22:19.363416+00:00",
+    "summary": "イラン軍がアメリカの企業であるSpaceXの運用する衛星インターネットサービス「Starlink」をアメリカ軍に対する攻撃の統制・支援に使っていたと、大手紙・ワシントンポストが報じました。しかし、国防総省の報道官によるとそのような記録はなく、SpaceXも「明らかにデタラメな内容」「そのような事実はないと伝えたのに中傷記事を掲載された」と記事の撤回と謝罪を求…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "スマホで撮影した写真のアングルを後から変更するAI機能「Recompose」をSamsungがテスト中",
+    "url": "https://gigazine.net/news/20261130-samsung-recompose/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 30 Nov 2026 10:51:00 +0900",
+    "fetched_at": "2026-11-30T02:22:19.360438+00:00",
+    "summary": "Samsungは2026年11月18日に、Galaxy向けUIであるOne UIのメジャーアップデート「One UI 9.5」のベータ版を一部の国のGalaxy S26シリーズを対象に公開しました。One UI 9.5のコードから、撮影した写真を別角度の写真に編集できるAIツール「Recompose」が開発中であると判明しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた",
+    "url": "https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 30 Nov 2026 09:00:00 +0900",
+    "fetched_at": "2026-11-30T02:22:19.362073+00:00",
+    "summary": "お気に入りの写真や絵画を部屋に飾りたいと思っても、写真を印刷したり額縁の中身を入れ替えたりするのは意外と手間がかかるもの。スマートホーム製品を展開するSwitchBotから登場した「SwitchBot AIアートキャンバス2」はフルカラーE-Inkディスプレイを採用した充電式のアートフレームで、世界の名画やスマートフォンで撮影した写真やAIで生成したアートを…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "サッカーの才能の宝庫ブラジルでは動画を分析して選手のスカウトを行うAIスカウトアプリが普及しつつある",
     "url": "https://gigazine.net/news/20260629-brazil-next-big-soccer-star-scouted-ai/",
     "source": "GIGAZINE",
@@ -9302,6 +9341,32 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+    "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-11-29T15:08:08Z",
+    "fetched_at": "2026-11-30T02:22:18.701752+00:00",
+    "summary": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+    "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-11-29T15:06:36Z",
+    "fetched_at": "2026-11-30T02:22:18.704841+00:00",
+    "summary": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ...…",
     "importance": "medium",
     "tags": [
       "it"
