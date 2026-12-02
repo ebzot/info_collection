@@ -9386,6 +9386,71 @@
     ]
   },
   {
+    "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+    "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-02T15:55:58Z",
+    "fetched_at": "2026-12-02T16:32:06.016780+00:00",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+    "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-02T15:53:35Z",
+    "fetched_at": "2026-12-02T16:32:06.019623+00:00",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+    "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-01T20:43:56Z",
+    "fetched_at": "2026-12-02T16:32:06.020212+00:00",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+    "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-01T20:39:36Z",
+    "fetched_at": "2026-12-02T16:32:06.020600+00:00",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garm...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+    "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-01T20:36:35Z",
+    "fetched_at": "2026-12-02T16:32:06.021111+00:00",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
     "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
     "source": "Publickey",
