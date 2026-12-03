@@ -3536,6 +3536,45 @@
     ]
   },
   {
+    "title": "Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」",
+    "url": "https://gigazine.net/news/20261203-atlasos/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 03 Dec 2026 23:00:00 +0900",
+    "fetched_at": "2026-12-03T20:49:09.595550+00:00",
+    "summary": "Windows 11は多機能な反面、広告の表示やテレメトリの送信に加え、多数のプリインストールアプリやバックグラウンドプロセスが常駐してCPU使用率やメモリ使用量を押し上げがちです。こうしたバックグラウンドの負荷や不要なデータ収集を削減し、無料でWindows 11をゲームや作業向けの軽量環境へと調整できるオープンソースのプロジェクトが「AtlasOS」です…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される",
+    "url": "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 03 Dec 2026 21:50:00 +0900",
+    "fetched_at": "2026-12-03T20:49:09.597529+00:00",
+    "summary": "製紙工程で生じる副産物を利用して、木工用接着剤の強度と耐水性を大幅に向上させる方法が開発されました。実験では水に浸した後の接着強度が改良前の接着剤の2倍以上に達したほか、接着部分がはがれるよりも先に木材そのものが壊れるケースも確認されています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー",
+    "url": "https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 03 Dec 2026 09:00:00 +0900",
+    "fetched_at": "2026-12-03T20:49:09.596604+00:00",
+    "summary": "SwitchBotのスマートロック製品群に、新たに「SwitchBot ロックUltra Max」と「SwitchBot 顔認証ドアベル」が加わりました。アプリで鍵を開けたり閉めたり、近づくだけで顔を認証したり、ドアベルを通じて来訪者と話したりといった玄関周りのあれこれを一括で管理できる製品です。どうやって使うのか、どんなドアに付けられるかなどを確認してみま…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "GLM-5.2の開発元による中国製AIエージェントアプリ「ZCode」、AnthropicやOpenAIのAIモデルも活用可能",
     "url": "https://gigazine.net/news/20260702-zcode-ai-agent/",
     "source": "GIGAZINE",
@@ -9380,6 +9419,32 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+    "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-03T15:34:06Z",
+    "fetched_at": "2026-12-03T20:49:09.462404+00:00",
+    "summary": "Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+    "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-03T15:29:28Z",
+    "fetched_at": "2026-12-03T20:49:09.486553+00:00",
+    "summary": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...…",
     "importance": "medium",
     "tags": [
       "it"
