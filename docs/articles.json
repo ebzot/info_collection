@@ -6279,6 +6279,32 @@
     ]
   },
   {
+    "title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
+    "url": "https://gigazine.net/news/20261205-amazon-lay-off-goodreads/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Sat, 05 Dec 2026 09:00:00 +0900",
+    "fetched_at": "2026-12-05T02:44:17.305739+00:00",
+    "summary": "Amazonが、傘下の読書記録・書評コミュニティサイト「Goodreads」を含む複数部門で人員削減を実施しました。AmazonはGoodreadsのエンジニア全員を解雇したとのウワサも流れていましたが、Amazonはこれを正式に否定しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「幽霊学生」を入学させて奨学金を受け取る詐欺が発生",
+    "url": "https://gigazine.net/news/20261205-ghost-student-scheme/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Sat, 05 Dec 2026 08:00:00 +0900",
+    "fetched_at": "2026-12-05T02:44:17.319437+00:00",
+    "summary": "盗んだ個人情報を使って大学に偽の学生を入学させ、奨学金を不正に受け取るという詐欺事件がアメリカで発生したことが分かりました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "アリババが従業員のClaude Code使用を禁止、セキュリティリスクの懸念のため",
     "url": "https://gigazine.net/news/20260704-alibaba-bans-claude-code/",
     "source": "GIGAZINE",
@@ -9263,6 +9289,45 @@
     "published_at": "Fri, 04 Sep 2026 06:00:00 +0900",
     "fetched_at": "2026-09-03T22:55:33.649195+00:00",
     "summary": "ダイヤル式黒電話は昭和期には一般的な家庭なら普通に存在したものの今や見かけることも稀であり、往時を知るものにノスタルジーを感じさせるアイテムです。RotaryCellプロジェクトはそんな過去の遺物ともいえる黒電話を、改造なしでバッテリー駆動の携帯電話として使用できるようにする試みです。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+    "url": "https://gigazine.net/news/20261204-winhance/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 04 Dec 2026 23:00:00 +0900",
+    "fetched_at": "2026-12-05T02:44:17.320961+00:00",
+    "summary": "Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリティが「Winhance」です。 続き…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた",
+    "url": "https://gigazine.net/news/20261204-open-webui-security-authentication/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 04 Dec 2026 22:30:00 +0900",
+    "fetched_at": "2026-12-05T02:44:17.321907+00:00",
+    "summary": "これまでの記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールし、外部のPCからもローカルAIを利用できるように設定したほか、複数人でローカルAIを利用できるようにユーザーアカウントを追加しました。今回は複数人で利用する際のセキュリティを高めるために多要素認証やユーザーごとの権限管理を設定するほか、Open …",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "ハッキングAIエージェントをハッキングし返すハニーポット「ArtexPot」",
+    "url": "https://gigazine.net/news/20261204-artexpot-honeypots/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 04 Dec 2026 21:32:00 +0900",
+    "fetched_at": "2026-12-05T02:44:17.322684+00:00",
+    "summary": "サイバーセキュリティ企業のNebuSecが、自律的にハッキングを行うAIエージェントを逆にハッキングするハニーポット「ArtexPot」を2026年11月28日に公開しました。NebuSecが実施した初期実験では、約92％のケースでAIエージェントの実行環境を乗っ取ることに成功しています。 続きを読む...…",
     "importance": "medium",
     "tags": [
       "it"
