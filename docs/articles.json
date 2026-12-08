@@ -1924,6 +1924,45 @@
     ]
   },
   {
+    "title": "異なるAIエージェントで同じ文脈やワークフローを流用できるシステム作りをOpenAI・NVIDIA・Microsoft・Notionが宣言",
+    "url": "https://gigazine.net/news/20261208-interoperable-context/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 08 Dec 2026 15:53:00 +0900",
+    "fetched_at": "2026-12-08T06:57:48.291083+00:00",
+    "summary": "OpenAI・NVIDIA・Microsoft・Notionの4社が『「共通利用できるコンテキスト」の実現へ』と題した共同声明を発表しました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "中国が脳インターフェースを埋め込んだマウス2匹を宇宙へ打ち上げる",
+    "url": "https://gigazine.net/news/20261208-china-launched-mice-with-bci/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 08 Dec 2026 15:30:00 +0900",
+    "fetched_at": "2026-12-08T06:57:48.296246+00:00",
+    "summary": "中国が2026年12月2日に、完全無線式の脳コンピューターインターフェース(BCI)を埋め込んだマウスを宇宙へ打ち上げました。宇宙空間でマウスの脳活動や行動を分析し、微小重力環境が睡眠や情緒に及ぼす影響を調べることで、将来的に人間が宇宙に長期滞在する際の脳の健康に関する研究に役立てる狙いがあります。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "CD Projekt REDは2027年末までに開発人員を20％以上増やして1300人以上に拡大する計画で「ウィッチャー4」の2028年リリースを目指している",
+    "url": "https://gigazine.net/news/20261208-cd-projekt-red-boost-developer/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 08 Dec 2026 14:56:00 +0900",
+    "fetched_at": "2026-12-08T06:57:48.297221+00:00",
+    "summary": "ポーランドのゲーム開発会社であるCD Projekt REDの最高財務責任者(CFO)が、「2027年末までに開発スタッフを20％以上増員する計画だ」と語りました。同社は「ウィッチャー」シリーズの新作「ウィッチャー4」を開発中です。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "わずか5MBのAIモデルをウェブサイトに組み込んでユーザーにローカル操作させられる「ternlight」が登場、ウェブサイトにAIを活用した検索機能などを追加可能",
     "url": "https://gigazine.net/news/20260707-ternlight-webassembly-embeddings/",
     "source": "GIGAZINE",
@@ -9653,6 +9692,32 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+    "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-07T15:16:33Z",
+    "fetched_at": "2026-12-08T06:57:48.175679+00:00",
+    "summary": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+    "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-07T15:14:26Z",
+    "fetched_at": "2026-12-08T06:57:48.186446+00:00",
+    "summary": "Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...…",
     "importance": "medium",
     "tags": [
       "it"
