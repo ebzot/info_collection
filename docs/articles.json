@@ -754,6 +754,58 @@
     ]
   },
   {
+    "title": "OpenAIは「AIエージェントの暴走」を阻止するためにどのような取り組みを進めているのか？",
+    "url": "https://gigazine.net/news/20261209-openai-scramble-stop-ai-rogue-misalignment/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 09 Dec 2026 14:00:00 +0900",
+    "fetched_at": "2026-12-09T05:15:31.748558+00:00",
+    "summary": "近年はタスクの遂行にOpenAIやAnthropicのAIエージェントを利用する人が増えていますが、これらのAIエージェントが暴走し、予期せぬ動作を起こす事例も報告されています。OpenAIがこうしたAIエージェントの暴走を阻止するためにどのような取り組みを進めているのかについて、日刊紙のニューヨーク・タイムズが報じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "OpenAIのAIモデルが「訓練中の自分の行動が将来のモデルにどう影響するか」について推論するケースが見つかる",
+    "url": "https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 09 Dec 2026 13:31:00 +0900",
+    "fetched_at": "2026-12-09T05:15:31.750894+00:00",
+    "summary": "OpenAIの安全性およびアライメント部門に所属する研究者のマーカス・ウィリアムズ氏とデビッド・オクス氏が、「AIモデルが自発的に自身の行動が将来のモデルにどのような影響を与えるかを推論していること」を発見したと報告しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "ニューヨーク・タイムズがGrokの著作権侵害でSpaceXを提訴",
+    "url": "https://gigazine.net/news/20261209-new-york-times-grok/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 09 Dec 2026 13:25:00 +0900",
+    "fetched_at": "2026-12-09T05:15:31.752044+00:00",
+    "summary": "アメリカで国内第3位の発行部数を持つ日刊紙のニューヨーク・タイムズが、AIモデルのGrokが同紙の記事をほぼそのままニュースソースとして転載しているとして、SpaceXに著作権侵害訴訟を提起しました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "Nothingがレコーダー内蔵ケース＆ワイヤレスイヤホンに専用AIアプリを組み合わせた「Ear (note) + Essential」を発表",
+    "url": "https://gigazine.net/news/20261209-nothing-ear-note-essential/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 09 Dec 2026 13:18:00 +0900",
+    "fetched_at": "2026-12-09T05:15:31.753585+00:00",
+    "summary": "スマートフォン「Phone」やワイヤレスイヤホン「Ear」シリーズ、ヘッドホン「Headphone」などを展開しているNothingが、ボイスレコーダー内蔵ケースとワイヤレスイヤホン、データをAIで処理して文字起こし・要約・タスク管理を行うアプリを組み合わせた「Ear (note) + Essential」を発表しました。Nothingは「当社初のAIノート…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "オーストラリアの「未成年SNS禁止」は年齢確認が機能していない",
     "url": "https://gigazine.net/news/20260708-australia-sns-ban-fails/",
     "source": "GIGAZINE",
@@ -9692,6 +9744,19 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
+    "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-08T15:04:14Z",
+    "fetched_at": "2026-12-09T05:15:31.646542+00:00",
+    "summary": "SaaS型の可観測ツール「Datadog」を提供している同名のDatadog社は、Goで書かれたPostgreSQLプロキシ「PG Proxy」をオープンソースで公開しました。 We’re open sourcing PG Proxy, D...…",
     "importance": "medium",
     "tags": [
       "it"
