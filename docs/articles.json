@@ -7566,6 +7566,45 @@
     ]
   },
   {
+    "title": "2026年12月14日のヘッドラインニュース",
+    "url": "https://gigazine.net/news/20261214-headline/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 14 Dec 2026 18:05:00 +0900",
+    "fetched_at": "2026-12-14T09:17:16.060032+00:00",
+    "summary": "NHKの大河ドラマ『豊臣兄弟！』が2026年12月13日(日)の放送で最終回を迎えました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "りんご風味で後味爽やかな「キリン 午後の紅茶 アップルティーソーダ」試飲レビュー",
+    "url": "https://gigazine.net/news/20261214-gogotea-apple-tea-soda/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 14 Dec 2026 17:30:00 +0900",
+    "fetched_at": "2026-12-14T09:17:16.061098+00:00",
+    "summary": "ブランド誕生40周年を迎えたキリン「午後の紅茶」に、炭酸飲料需要の高まる12月向け新商品として「アップルティーソーダ」が2026年12月8日(火)から加わったので、買ってきて飲んでみました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
+    "url": "https://gigazine.net/news/20261214-inkling-2-mini-base/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 14 Dec 2026 17:03:00 +0900",
+    "fetched_at": "2026-12-14T09:17:16.062001+00:00",
+    "summary": "OpenAIの元CTOであるミラ・ムラティ氏が設立したAI企業のThinking Machines Labが、ベースモデル(基盤モデル)「Inkling 2 Mini Base」を現地時間の2026年12月11日に公開しました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "中学校でのスマホ禁止ルールは生徒の生活の質や健康状態を大幅に改善することはないとの研究結果",
     "url": "https://gigazine.net/news/20260713-school-smartphone-bans-mental-health/",
     "source": "GIGAZINE",
@@ -9991,6 +10030,32 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+    "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-13T15:16:27Z",
+    "fetched_at": "2026-12-14T09:17:15.916958+00:00",
+    "summary": "IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある活動が発見されたこと、そしてTerraformをクラウドサー...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+    "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-13T15:08:28Z",
+    "fetched_at": "2026-12-14T09:17:15.920955+00:00",
+    "summary": "オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。 Introducing Graf...…",
     "importance": "medium",
     "tags": [
       "it"
