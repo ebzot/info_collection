@@ -468,6 +468,71 @@
     ]
   },
   {
+    "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
+    "url": "https://gigazine.net/news/20261216-hotd0g-ios/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 16 Dec 2026 18:23:00 +0900",
+    "fetched_at": "2026-12-16T09:23:35.331891+00:00",
+    "summary": "iPhoneやiPadでアプリ同士を隔離するセキュリティ機能「サンドボックス」を突破し、他のアプリが保存しているデータを読み書きできるゼロデイ脆弱(ぜいじゃく)性「hotd0g」が公開されました。発見者はAppleに報告してから約5カ月が経過しても修正されなかったことを受け、脆弱性の詳細と実証コードを公開しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "イタリアンソーセージ風謎肉が入った「カップヌードル ドミノ・ピザ チリトマト」試食レビュー",
+    "url": "https://gigazine.net/news/20261216-cupnoodle-dominos/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 16 Dec 2026 17:00:00 +0900",
+    "fetched_at": "2026-12-16T09:23:35.342183+00:00",
+    "summary": "カップヌードル チリトマトヌードルとドミノ・ピザがコラボしたカップ麺「カップヌードル ドミノ・ピザ チリトマト」が2026年12月14日に登場しました。イタリアンソーセージ風謎肉や焙煎チーズパウダーによってドミノ・ピザの看板メニューであるドミノ・デラックスの味を表現しているとのこと。どんな味に仕上がっているのか気になったので実際に買って食べてみました。 続き…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「AIはまだ失業率に影響を与えていない」とするAI経済レポートをAnthropicが公開",
+    "url": "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 16 Dec 2026 16:00:00 +0900",
+    "fetched_at": "2026-12-16T09:23:35.343229+00:00",
+    "summary": "Claudeを開発するAnthropicが、AIが経済に及ぼす影響を評価したレポート「Anthropic Economic Index」の2026年12月版を公開しました。レポート中ではAIが労働者の失業率や時給、学生のキャリアプランに与える影響について報告されています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "OpenAIが初の自社製AIチップ「Jalapeño」をエージェント型推論ベンチマーク「AgentX」に投入してNVIDIA Vera Rubin NVL72を上回る最大17倍のワット当たり性能を記録",
+    "url": "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 16 Dec 2026 15:38:00 +0900",
+    "fetched_at": "2026-12-16T09:23:35.344049+00:00",
+    "summary": "以前から公開されているOpenAIのカスタム推論チップ「Jalapeño(ハラペーニョ)」のベンチマークスコアがSemiAnalysisのAI推論性能ベンチマークプラットフォームである「InferenceX」に登場しました。Metaの「Muse Spark 1.3」を実行させた結果が公開されています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
+    "url": "https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 16 Dec 2026 14:37:00 +0900",
+    "fetched_at": "2026-12-16T09:23:35.345013+00:00",
+    "summary": "OpenAI・Anthropic・Metaの3社が、SNS経由で外国人をロシア軍に勧誘しようとする工作活動を特定しました。報告によると、ロシア軍への勧誘では「民間の仕事」「契約一時金が1万～1万8000ドル(約160万～290万円)」「月給2500～3000ドル(約40万～49万円)」「航空券やビザ取得費用を全額負担」「ロシア国籍を取得できる」といった待遇が…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "ロジクールの無線マウスやキーボードに付属する「Logi Bolt」ドングルは単なるUSBドングルではない",
     "url": "https://gigazine.net/news/20260715-logitech-logi-bolt-spec/",
     "source": "GIGAZINE",
