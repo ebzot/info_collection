@@ -3068,6 +3068,32 @@
     ]
   },
   {
+    "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+    "url": "https://gigazine.net/news/20261217-orca/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 17 Dec 2026 23:00:00 +0900",
+    "fetched_at": "2026-12-18T00:05:40.443304+00:00",
+    "summary": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit wor…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される",
+    "url": "https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 17 Dec 2026 21:00:00 +0900",
+    "fetched_at": "2026-12-18T00:05:40.444282+00:00",
+    "summary": "iPhoneではあるアプリから「連絡先」や「写真」など別アプリの情報にアクセスする場合、ユーザーからの許可が必要となります。アプリによるカメラへのアクセスを「許可しない」とした選択した場合でも、アプリがライブカメラ映像を受信することを止めることができない脆弱性「CVE-2026-86990」を、セキュリティエンジニアのordinal0さんが報告しました。 続…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
     "url": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
     "source": "GIGAZINE",
@@ -8918,6 +8944,32 @@
     ]
   },
   {
+    "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+    "url": "https://gigazine.net/news/20261218-ai-miserable/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 18 Dec 2026 08:00:00 +0900",
+    "fetched_at": "2026-12-18T00:05:40.441134+00:00",
+    "summary": "AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています。一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフランシスコ大学応用データ倫理センター創設者のレイチェル・トーマス氏が解説しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+    "url": "https://gigazine.net/news/20261218-opensky/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 18 Dec 2026 07:00:00 +0900",
+    "fetched_at": "2026-12-18T00:05:40.442407+00:00",
+    "summary": "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "AI音楽生成サービス「Suno」がYouTubeやDeezerから数百万曲をスクレイピングしていたことが流出したソースコードから判明",
     "url": "https://gigazine.net/news/20260717-suno-scraping-from-youtube-deezer/",
     "source": "GIGAZINE",
@@ -10147,6 +10199,19 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+    "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-17T15:14:45Z",
+    "fetched_at": "2026-12-18T00:05:40.330349+00:00",
+    "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website...…",
     "importance": "medium",
     "tags": [
       "it"
