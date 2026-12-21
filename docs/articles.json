@@ -4277,6 +4277,19 @@
     ]
   },
   {
+    "title": "富士通が快適で機能的なワークスペース作りにこだわったキーボード「FMV Keyboard X」とマウス「FMV Mouse X」実機レビュー",
+    "url": "https://gigazine.net/news/20261220-fmv-keyboard-x-mouse-x/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Sun, 20 Dec 2026 23:10:00 +0900",
+    "fetched_at": "2026-12-21T00:04:25.220974+00:00",
+    "summary": "富士通は2026年10月にパソコンの利用環境全体を快適にする「FMV Accessory」を発表し、FMV Accessoryのキーボードとして「FMV Keyboard X」とマウス「FMV Mouse X」をリリースしました。FMV Keyboard XとFMV Mouse Xの実機を借りることができたので、実際に使ってみました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "愛犬が欲しがるクリスマスプレゼントとは一体何か？",
     "url": "https://gigazine.net/news/20261220-gift-for-dog/",
     "source": "GIGAZINE",
@@ -7579,6 +7592,32 @@
     ]
   },
   {
+    "title": "AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性",
+    "url": "https://gigazine.net/news/20261221-problem-finding/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 21 Dec 2026 08:00:00 +0900",
+    "fetched_at": "2026-12-21T00:04:25.218595+00:00",
+    "summary": "AIは与えられた問題を素早く解決する能力に優れていますが、多くの問題において最も難しいのは「何を解決すべきか」を見極めることです。AIの教育や研究に取り組むfast.aiの共同創設者であるレイチェル・トーマス氏が、50年以上にわたる問題解決の研究成果とAIの開発方針が矛盾していると指摘しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "Matrixにおける暗号化の仕組み",
+    "url": "https://gigazine.net/news/20261221-encryption-in-matrix/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 21 Dec 2026 07:00:00 +0900",
+    "fetched_at": "2026-12-21T00:04:25.219961+00:00",
+    "summary": "Matrix Conference 2026においてElementの暗号チームが、Matrixにおけるエンドツーエンド暗号化の根幹をなす「Megolm」アルゴリズムおよび「Olm」チャネルの仕組みについて解説を行いました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "フランス賭博規制庁が予測市場・Polymarketへのアクセスを遮断",
     "url": "https://gigazine.net/news/20260720-france-block-polymarket/",
     "source": "GIGAZINE",
@@ -10329,6 +10368,32 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+    "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-20T15:34:00Z",
+    "fetched_at": "2026-12-21T00:04:25.065445+00:00",
+    "summary": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+    "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-20T15:29:42Z",
+    "fetched_at": "2026-12-21T00:04:25.073490+00:00",
+    "summary": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営者らへの案内を発表しました。 ここ最近、GMOインターネット...…",
     "importance": "medium",
     "tags": [
       "it"
