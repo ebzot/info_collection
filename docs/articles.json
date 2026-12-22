@@ -1508,6 +1508,45 @@
     ]
   },
   {
+    "title": "OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始",
+    "url": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 22 Dec 2026 11:14:00 +0900",
+    "fetched_at": "2026-12-22T02:30:41.234732+00:00",
+    "summary": "OpenAIが、企業や研究機関をAIの最前線へとつなぐ新しいプログラム「OpenAI Voyager」を発表しました。このプログラムを通じて最初に提供されるモデル「GPT-Ada」も公開されています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場",
+    "url": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 22 Dec 2026 10:56:00 +0900",
+    "fetched_at": "2026-12-22T02:30:41.188725+00:00",
+    "summary": "Anthropicが新たなAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を2026年12月21日に発表しました。コーディングや分析、デザインなどの能力が向上したほか、自然言語による指示で3Dモデルを設計できる新機能「Claude 3D Builds」もベータ版として公開されています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
+    "url": "https://gigazine.net/news/20261222-styledocx/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 22 Dec 2026 09:00:00 +0900",
+    "fetched_at": "2026-12-22T02:30:41.233260+00:00",
+    "summary": "ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わってしまったり、ちょっとした修正のためにAIに何度も指示を出す必要があったりします。有限会社テクノスタイルが開発したWindows向けの文書作成ソフト「StyleDocx(スタイルドックス)」を使えば、普段使っている生成AIで作成する文書の…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "無料で使えるCloudflare Accessの「サービス認証」を設定して外出先のアプリから自宅のローカルAIにアクセスしてみた",
     "url": "https://gigazine.net/news/20260721-cloudflare-service-token/",
     "source": "GIGAZINE",
@@ -10368,6 +10407,32 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+    "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-21T15:05:17Z",
+    "fetched_at": "2026-12-22T02:30:41.057355+00:00",
+    "summary": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+    "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-21T02:30:23Z",
+    "fetched_at": "2026-12-22T02:30:41.065045+00:00",
+    "summary": "Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...…",
     "importance": "medium",
     "tags": [
       "it"
