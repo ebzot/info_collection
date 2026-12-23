@@ -273,6 +273,32 @@
     ]
   },
   {
+    "title": "Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か",
+    "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 23 Dec 2026 07:00:00 +0900",
+    "fetched_at": "2026-12-23T00:56:53.008463+00:00",
+    "summary": "個人向けAIエージェントの「Muse」や大規模言語モデル「LLaMA」を開発するMetaが、2026年12月に閉鎖された海賊版サイト「Anna's Archive」を通じて約82テビバイト(TiB)もの海賊版書籍を共有していた可能性があると、Metaに対する略式判決の申し立てで主張されています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース",
+    "url": "https://gigazine.net/news/20261223-pi-roam/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 23 Dec 2026 06:00:00 +0900",
+    "fetched_at": "2026-12-23T00:56:53.009365+00:00",
+    "summary": "Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、個人のワークフローに合わせてコーディングエージェントを調整する、パートナーとエージェント型メール・カレンダーワークステーションを共有する、子どもたちと一緒にコンピュータゲームを構築する、といった多様なアプリケーション作成を可能にします。 続…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "USB早見表、規格ごとの速度・配線・給電能力がひと目でわかる",
     "url": "https://gigazine.net/news/20260722-usb-cheat-sheet/",
     "source": "GIGAZINE",
@@ -1502,6 +1528,32 @@
     "published_at": "Tue, 22 Sep 2026 08:00:00 +0900",
     "fetched_at": "2026-09-21T23:46:08.720261+00:00",
     "summary": "カリフォルニア州の大学生3人が、カリフォルニア州北部に位置する標高4321.8mのシャスタ山を登山中に救助されました。この大学生はAIで登頂計画を立てていて、ルートから外れてしまったとのことです。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "実写映画版「ゼルダの伝説」の最初のトレーラーがついに公開、新キャストも続々発表＆公開日は2027年4月29日に決定",
+    "url": "https://gigazine.net/news/20261222-zelda-movie-direct/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 22 Dec 2026 22:50:00 +0900",
+    "fetched_at": "2026-12-23T00:56:53.009972+00:00",
+    "summary": "任天堂は2023年11月に実写映画版「ゼルダの伝説」の企画開発開始を発表し、2025年3月に公開日を発表し、2026年5月には公開日を前倒しすることを発表しました。そんな実写映画版「ゼルダの伝説」の最初のトレーラーが「映画『ゼルダの伝説』Direct 2026.12.22」で放送されました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
+    "url": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 22 Dec 2026 22:30:00 +0900",
+    "fetched_at": "2026-12-23T00:56:53.010730+00:00",
+    "summary": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中で、2028年までに運用量は3倍になると見積もられています。 続きを読む...…",
     "importance": "medium",
     "tags": [
       "it"
@@ -10407,6 +10459,19 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+    "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-22T15:27:01Z",
+    "fetched_at": "2026-12-23T00:56:52.941401+00:00",
+    "summary": "Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...…",
     "importance": "medium",
     "tags": [
       "it"
