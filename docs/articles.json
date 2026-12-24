@@ -273,6 +273,45 @@
     ]
   },
   {
+    "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
+    "url": "https://gigazine.net/news/20261223-gauge/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 23 Dec 2026 23:00:00 +0900",
+    "fetched_at": "2026-12-24T01:03:00.516319+00:00",
+    "summary": "開発したツールやAIに作業手順を伝えるSkillをAIコーディングエージェントに正しく使わせるには、実行時の挙動を確認し続ける作業が欠かせません。そこでローカルの仮想環境Dockerと手元のエージェントを組み合わせ、コマンドラインからアカウント不要でテスト・分析・再テストのループを回せるオープンソースCLIが「Gauge」です。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "人間の脳はロボット製の「第3の親指」にほぼ瞬時に適応できることが判明",
+    "url": "https://gigazine.net/news/20261223-brain-adapts-to-robotic-third-thumb/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 23 Dec 2026 22:00:00 +0900",
+    "fetched_at": "2026-12-24T01:03:00.517358+00:00",
+    "summary": "人間の手に6本目の指として装着するロボット製の「第3の親指」を用いた実験で、人間の脳は人工的に追加された指から伝わる感覚をほぼ瞬時に理解できることがイギリスのケンブリッジ大学などの研究チームによって明らかになりました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+    "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 23 Dec 2026 21:00:00 +0900",
+    "fetched_at": "2026-12-24T01:03:00.518379+00:00",
+    "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問題にも対応できるとのことです。 続きを読む…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か",
     "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
     "source": "GIGAZINE",
@@ -2802,6 +2841,19 @@
     "published_at": "Thu, 24 Sep 2026 06:00:00 +0900",
     "fetched_at": "2026-09-23T23:23:43.215542+00:00",
     "summary": "AIに文章の手直しを頼むと、整いすぎた言い回しを提案されたり、原稿を必要以上に褒められたりすることがあります。開発者向けパブリッククラウドのFly.ioで働くセキュリティ研究者・ソフトウェア開発者のトーマス・H・プタチェク氏が、自分らしさを損なわずに大規模言語モデル(LLM)で文章を手直しする方法を自身のブログで説明しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "どのAIサブスクがオトクかが分かる「AI subscription picker」",
+    "url": "https://gigazine.net/news/20261224-calculate-ai-cost/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 24 Dec 2026 07:00:00 +0900",
+    "fetched_at": "2026-12-24T01:03:00.514526+00:00",
+    "summary": "「AI subscription picker」はAIサブスクリプションプランと直接API価格を比較・分析するツールであり、AIの利用コストを理解し最適なプランを選択するのに必要な情報を提供することを目的としています。 続きを読む...…",
     "importance": "medium",
     "tags": [
       "it"
@@ -10459,6 +10511,19 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+    "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+    "source": "Publickey",
+    "category": "it",
+    "published_at": "2026-12-23T15:37:03Z",
+    "fetched_at": "2026-12-24T01:03:00.410742+00:00",
+    "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...…",
     "importance": "medium",
     "tags": [
       "it"
