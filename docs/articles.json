@@ -5603,6 +5603,45 @@
     ]
   },
   {
+    "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+    "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Sat, 26 Dec 2026 09:00:00 +0900",
+    "fetched_at": "2026-12-26T00:47:58.185001+00:00",
+    "summary": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "なぜクリスマスソングは頭から離れなくなるのか",
+    "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Sat, 26 Dec 2026 08:00:00 +0900",
+    "fetched_at": "2026-12-26T00:47:58.196618+00:00",
+    "summary": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。冬の訪れを感じさせて気分が高揚するかもしれませんが、聞きすぎるとしばしばメロディーが頭から離れなくなってしまうことも。こうした曲が耳に残ってしまう理由と、頭から追い出す方法を専門家が解…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
+    "url": "https://gigazine.net/news/20261226-batteryhub/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 +0900",
+    "fetched_at": "2026-12-26T00:47:58.198308+00:00",
+    "summary": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "ロボタクシー関連法案を巡り関係悪化中のWaymoがUberとの提携解消を検討",
     "url": "https://gigazine.net/news/20260725-waymo-uber-tie-up-to-end/",
     "source": "GIGAZINE",
@@ -8808,6 +8847,32 @@
     "published_at": "Fri, 25 Sep 2026 06:00:00 +0900",
     "fetched_at": "2026-09-24T23:42:51.109287+00:00",
     "summary": "2026年2月にイラン南部の小学校へアメリカ軍のミサイルが着弾し、少なくとも123人の子どもを含む150人以上が死亡しました。経済紙・Bloombergの取材に応じた匿名の当局関係者によると、学校の敷地がイラン革命防衛隊の施設としてデータベースに登録されたままであったことが、小学校にミサイル攻撃が行われた一因だそうです。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
+    "url": "https://gigazine.net/news/20261225-disc-image-studio/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 25 Dec 2026 23:00:00 +0900",
+    "fetched_at": "2026-12-26T00:47:58.199566+00:00",
+    "summary": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通常のデータ保存との両立や実験的なカラー描画にも対応した無料のオープンソースツール…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "ASUSのメモリ64GB搭載14型ビジネス向けノートPC「ASUS ExpertBook Ultra(B9406CAA)」レビュー",
+    "url": "https://gigazine.net/news/20261225-asus-expertbook-ultra-b9406/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 25 Dec 2026 22:30:00 +0900",
+    "fetched_at": "2026-12-26T00:47:58.201319+00:00",
+    "summary": "「ASUS ExpertBook Ultra(B9406CAA)」は14型の有機ELディスプレイを備えた重さ約1.1kgのビジネス向けノートPCです。Intelの「Core Ultra X7 358H」と64GBのメモリを搭載したモデルを借りることができたので、外観をチェックしたり各種ベンチマークを実行したりしてみました。 続きを読む...…",
     "importance": "medium",
     "tags": [
       "it"
