@@ -1287,6 +1287,45 @@
     ]
   },
   {
+    "title": "氷はなぜあんなに滑りやすいのか？",
+    "url": "https://gigazine.net/news/20261229-why-ice-is-so-slippery/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 29 Dec 2026 10:00:00 +0900",
+    "fetched_at": "2026-12-29T03:23:30.778512+00:00",
+    "summary": "氷の上で足を滑らせると、踏ん張ろうとしてもなかなか止まれずに転んでしまうことがあります。ノルウェーのオスロ大学などの研究チームが氷の表面で起こる現象を分子レベルでシミュレーションした結果、氷の上をわずか1mmほど滑るだけで摩擦熱によって摩擦が大幅に減少し、さらに滑りやすくなることがわかりました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
+    "url": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 29 Dec 2026 09:00:00 +0900",
+    "fetched_at": "2026-12-29T03:23:30.781806+00:00",
+    "summary": "GIGAZINEで年に3回実施しているプレゼントアンケートで、GIGAZINE読者がPCやスマートフォンでどんなメールクライアントやアプリを利用しているのか調査してみました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「サメ」に関する4つのウソ・ホント",
+    "url": "https://gigazine.net/news/20261229-shark-myths/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 29 Dec 2026 08:00:00 +0900",
+    "fetched_at": "2026-12-29T03:23:30.782858+00:00",
+    "summary": "映画『ジョーズ』の影響でサメは凶暴で危険だというイメージが世間に浸透していますが、危険ではあるものの、実はジョーズほど凶暴ではありません。このようなサメに関するよくある誤解を海洋学の専門家が解説しました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "Facebookで他人のコンテンツを盗んだ上で「昔の投稿を編集してアップロード」することで権利を奪う詐欺が横行している",
     "url": "https://gigazine.net/news/20260728-facebook-copyright/",
     "source": "GIGAZINE",
@@ -7586,6 +7625,32 @@
     "published_at": "Mon, 28 Sep 2026 06:00:00 +0900",
     "fetched_at": "2026-09-27T23:32:22.997030+00:00",
     "summary": "「興味のあることには長時間集中できるのに、日常の用事にはなかなか手がつかない」といった集中力の偏りについて本人がどう受け止めるかは、診断を機に変わることがあります。イギリス・ウルバーハンプトン大学のトレーシー・ケリー氏らが、大人になってから注意欠如多動症(ADHD)と診断された女性12人に話を聞いた結果を報告しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
+    "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 28 Dec 2026 23:00:00 +0900",
+    "fetched_at": "2026-12-29T03:23:30.783828+00:00",
+    "summary": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキル…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+    "url": "https://gigazine.net/news/20261228-amazon-instinct/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Mon, 28 Dec 2026 21:15:00 +0900",
+    "fetched_at": "2026-12-29T03:23:30.785198+00:00",
+    "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...…",
     "importance": "medium",
     "tags": [
       "it"
