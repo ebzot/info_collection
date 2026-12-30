@@ -39,6 +39,58 @@
     ]
   },
   {
+    "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+    "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 30 Dec 2026 10:00:00 +0900",
+    "fetched_at": "2026-12-30T01:44:46.005441+00:00",
+    "summary": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ",
+    "url": "https://gigazine.net/news/20261230-most-beautiful-faces-2026/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 30 Dec 2026 09:00:00 +0900",
+    "fetched_at": "2026-12-30T01:44:46.049929+00:00",
+    "summary": "毎年年末に映画評論サイトのTC Candlerが発表する「世界で最も美しい顔トップ100」の2026年版が発表されました。2025年版では日本からTWICEのサナ(湊崎紗夏)、ミナ(名井南)、モデルの池田穂乃花、女優の大和田南那、MEOVVのアンナ(田中杏奈)、LE SSERAFIMのカズハが選出されていましたが、2026年版ではミナ、池田穂乃花、大和田南那…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
+    "url": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 30 Dec 2026 08:00:00 +0900",
+    "fetched_at": "2026-12-30T01:44:46.053678+00:00",
+    "summary": "ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。新たに、直感ではなく機械学習で患者の重症度を評価する手法が考案されました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
+    "url": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 30 Dec 2026 07:00:00 +0900",
+    "fetched_at": "2026-12-30T01:44:46.055126+00:00",
+    "summary": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しか…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "GPT-5.6やClaude Opusの性能を「MCPサーバーを構築できるか？」という観点で測定したベンチマークテスト「mcpbench」",
     "url": "https://gigazine.net/news/20260729-mcpbench/",
     "source": "GIGAZINE",
@@ -1281,6 +1333,19 @@
     "published_at": "Tue, 29 Sep 2026 06:00:00 +0900",
     "fetched_at": "2026-09-29T00:46:40.486459+00:00",
     "summary": "野球の試合中継で、「赤ちゃんとリュックを背負い食べ物を抱えてパパの元へ向かうママ」が映し出されたところ、インターネット上で「何もせず席でママと食べ物を待つだけのパパ」に対する批判の声が大量に投稿されるようになりました。しかし、これは完全に誤解であると、動画のママ本人が反論しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
+    "url": "https://gigazine.net/news/20261229-openbot/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Tue, 29 Dec 2026 23:00:00 +0900",
+    "fetched_at": "2026-12-30T01:44:46.057184+00:00",
+    "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenB…",
     "importance": "medium",
     "tags": [
       "it"
