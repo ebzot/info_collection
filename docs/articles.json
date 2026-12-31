@@ -39,6 +39,32 @@
     ]
   },
   {
+    "title": "月と地球を結ぶSpaceXの月通信ネットワーク「LunarLink」計画",
+    "url": "https://gigazine.net/news/20261230-spacex-lunarlink/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 30 Dec 2026 23:40:00 +0900",
+    "fetched_at": "2026-12-31T01:27:51.970615+00:00",
+    "summary": "人工衛星を利用して地球上のどんな場所でもインターネットに接続できるようになる衛星インターネットサービス「Starlink」を提供するSpaceXが、月と地球を結ぶ「Lunarlink」を開発していることを明らかにしました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+    "url": "https://gigazine.net/news/20261230-open-notebook/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Wed, 30 Dec 2026 23:00:00 +0900",
+    "fetched_at": "2026-12-31T01:27:51.971459+00:00",
+    "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロ…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
     "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
     "source": "GIGAZINE",
@@ -2607,6 +2633,45 @@
     "published_at": "Tue, 01 Dec 2026 17:00:00 +0900",
     "fetched_at": "2026-12-01T09:40:59.062836+00:00",
     "summary": "「ブラックサンダー」の有楽製菓から、「ダブルのサンダーひとくちサイズ いちご&バター」が2026年12月1日に新登場しました。「いちご」と「バター」の2種類をひと袋に詰め合わせたブラックサンダーひとくちサイズシリーズ初のアソートタイプになっているとのことなので、編集部に届いた新商品をさっそく食べてみました。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ",
+    "url": "https://gigazine.net/news/20261231-gigazine-kindle-ranking-2026/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 31 Dec 2026 10:00:00 +0900",
+    "fetched_at": "2026-12-31T01:27:51.954711+00:00",
+    "summary": "GIGAZINEの記事を電子化した書籍を対象に、「2026年で最もたくさん読まれた記事トップ100」がわかるランキングを作ってみました。Google検索の影響が大きい普段のアクセス解析記事と違い、Amazonならではのランキングとなっています。なお、集計期間は2026年1月1日～12月25日となっています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "iPhoneと同等の薄さでMagSafe対応なので背面にピタッと磁石でくっつく5000mAhの半固体モバイルバッテリー「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」を使ってみた",
+    "url": "https://gigazine.net/news/20261231-cio-smartcoby-slim-ii-wireless-2-ss5k/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 31 Dec 2026 09:00:00 +0900",
+    "fetched_at": "2026-12-31T01:27:51.968871+00:00",
+    "summary": "スマートフォンにとって欠かせないアクセサリーのひとつとなったモバイルバッテリーですが、重くてかさばったり、容量が物足りなかったり、発火の恐れがあったりと、不満点が簡単に挙げられます。そんなモバイルバッテリーにありがちな欠点を解消してしまったのが、大阪に本社を置くデジタル機器メーカー・CIOの半固体モバイルバッテリーである「SMARTCOBY SLIMⅡ Wi…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "泥を体に塗ってカモフラージュする新種のクモが日本の妖怪にちなんで「泥田坊」と名付けられる",
+    "url": "https://gigazine.net/news/20261231-cryptothele-dorotabo-spider/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Thu, 31 Dec 2026 08:00:00 +0900",
+    "fetched_at": "2026-12-31T01:27:51.969900+00:00",
+    "summary": "タイで新種のクモが発見され、泥を体にまとうという性質から日本の妖怪「泥田坊」にちなんで「Cryptothele dorotabo」と名付けられました。 続きを読む...…",
     "importance": "medium",
     "tags": [
       "it"
