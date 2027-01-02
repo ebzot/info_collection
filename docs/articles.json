@@ -7527,6 +7527,32 @@
     ]
   },
   {
+    "title": "手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー",
+    "url": "https://gigazine.net/news/20270102-elecom-egg-mouse/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Sat, 02 Jan 2027 10:00:00 +0900",
+    "fetched_at": "2027-01-02T01:47:01.573056+00:00",
+    "summary": "エレコムが1988年に発売した卵型のマウス「EGG MOUSE(エッグマウス)」の2026年モデルが登場しました。新しいEGG MOUSEはシリコン製のカバーを交換して見た目を変えられるほか、最大3台のデバイスとペアリングできるBluetooth接続の静音マウスになっています。GIGAZINE冬のプレゼント企画で提供してもらったので、実際にどんなマウスなのか…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "子どもが「良かった」など短い言葉でしか話さないのはなぜか？どうすればもっと話すようになるのか？",
+    "url": "https://gigazine.net/news/20270102-teen-one-word-answer/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Sat, 02 Jan 2027 08:00:00 +0900",
+    "fetched_at": "2027-01-02T01:47:01.580296+00:00",
+    "summary": "幼い子どもは親が何を聞いても「良かった」「楽しかった」など短い言葉でしか返さず、多くを語ろうとしないことがあります。この行動は多くの子どもに共通し、その理由もある程度分かっているということで、教育学の専門家が詳しく解説しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
     "title": "「研究論文がSNSで著名な学者に紹介されること」が研究者の求職活動にメリットをもたらすとの研究結果",
     "url": "https://gigazine.net/news/20260801-sns-promotion-paper-academic-hiring/",
     "source": "GIGAZINE",
@@ -10966,6 +10992,45 @@
     "published_at": "Fri, 02 Oct 2026 06:00:00 +0900",
     "fetched_at": "2026-10-02T00:25:33.042822+00:00",
     "summary": "AIが生物兵器や核戦争、社会の崩壊などを通じて人類を滅ぼす可能性を、ニューサウスウェールズ大学のAI研究者であるトビー・ウォルシュ教授が5つのシナリオに分けて論じています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "世界石投げ選手権大会での不正行為スキャンダル",
+    "url": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 01 Jan 2027 22:00:00 +0900",
+    "fetched_at": "2027-01-02T01:47:01.581167+00:00",
+    "summary": "スコットランド西部のイースデール島で開催される世界ストーンスキミング選手権はユニークな競技として知られていますが、近年発生した不正疑惑でも注目を集めています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選",
+    "url": "https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 01 Jan 2027 21:00:00 +0900",
+    "fetched_at": "2027-01-02T01:47:01.581970+00:00",
+    "summary": "コーヒーには覚醒作用があるカフェインが含まれているため、飲むと目が覚めて集中力が高まることが知られています。ところが、コーヒーが体に及ぼす影響は覚醒作用だけではないとのことで、オーストラリアカトリック大学の栄養・食品科学科上級講師であるエマ・ベケット氏がコーヒーが体に及ぼす意外な影響を7つ紹介しています。 続きを読む...…",
+    "importance": "medium",
+    "tags": [
+      "it"
+    ]
+  },
+  {
+    "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+    "url": "https://gigazine.net/news/20270101-9router/",
+    "source": "GIGAZINE",
+    "category": "it",
+    "published_at": "Fri, 01 Jan 2027 18:00:00 +0900",
+    "fetched_at": "2027-01-02T01:47:01.605266+00:00",
+    "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーター…",
     "importance": "medium",
     "tags": [
       "it"
